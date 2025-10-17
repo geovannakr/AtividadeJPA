@@ -1,5 +1,6 @@
 package com.weg.iniciandoJPA.model;
 
+import com.weg.iniciandoJPA.model.Enum.StatusPedido;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -29,12 +30,5 @@ public class Pedido {
 
     @Enumerated(EnumType.STRING)
     @Column(name = "status_pedido", nullable = false)
-    private statusPedido statusPedido;
-
-    public enum statusPedido {
-        PENDENTE,
-        ENVIADO,
-        ENTREGUE,
-        CANCELADO
-    }
+    private StatusPedido statusPedido;
 }

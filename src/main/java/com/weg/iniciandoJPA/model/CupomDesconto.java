@@ -29,5 +29,5 @@ public class CupomDesconto {
 
     @Temporal(TemporalType.DATE)
     @Column(name = "data_validade", nullable = false)
-    private Date dataValidade
+    private Date dataValidade;
 }

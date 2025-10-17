@@ -1,5 +1,6 @@
 package com.weg.iniciandoJPA.model;
 
+import com.weg.iniciandoJPA.model.Enum.FormaPagamento;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -31,11 +32,4 @@ public class Pagamento {
     @Enumerated(EnumType.STRING)
     @Column(name = "forma_pagamento", nullable = false)
     private FormaPagamento formaPagamento;
-
-    public enum FormaPagamento {
-        PIX,
-        BOLETO,
-        CRÉDITO,
-        DÉBITO
-    }
 }
